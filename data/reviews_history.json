@@ -1,5 +1,21 @@
 [
     {
+        "store": "ios",
+        "app": "Schwäbische",
+        "rating": 4,
+        "text": "Einfaches Wischen und Entfall der Werbung ( nähert sich  dem Stil von Facebook an)",
+        "date": "2026-12-01",
+        "id": "2f77602538827bc75997eee0f40c267a990c87bb6df34559a3900db2d539290c"
+    },
+    {
+        "store": "ios",
+        "app": "Schwäbische",
+        "rating": 1,
+        "text": "Ganz ganz schlecht",
+        "date": "2026-12-01",
+        "id": "664e198e9a70d90fae4f5e13d281ac8d3f592c13cffb36e08c73ecbc96a6d35c"
+    },
+    {
         "store": "android",
         "app": "Nordkurier",
         "rating": 1,
