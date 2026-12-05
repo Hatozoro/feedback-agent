@@ -1,5 +1,13 @@
 [
     {
+        "store": "android",
+        "app": "Nordkurier",
+        "rating": 1,
+        "text": "Die App ist auf einem Tablett einfach schlecht. Es geht nur darum, Werbung zu schalten. Das Abo für regionale Zeitung freizuschalten geht ohne technische Hilfe nicht, weil das von der Programmierung offenbar so gewollt ist. Ich habe keine Lust, meine Daten mit weiteren nicht bekannten Akteuren zu teilen. Hände weg von dieser App. Ich bin sicher kein Technikmuffel, aber an so etwas kann man nur scheitern. Schade für den regionalen Journalismus.",
+        "date": "2026-12-03",
+        "id": "099b97b5b4a57c9eb01c21005f96410195a8f7366ad66eace13ff7adfb69f1c9"
+    },
+    {
         "store": "ios",
         "app": "Schwäbische",
         "rating": 4,
