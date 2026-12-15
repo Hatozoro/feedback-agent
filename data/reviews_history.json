@@ -2,6 +2,14 @@
     {
         "store": "android",
         "app": "Nordkurier",
+        "rating": 5,
+        "text": "vielen lieben Dank an Herren Lucius und Melzer. Sie haben uns erst genommen. Beide Redakteure sind an unsere Probleme einfühlsam und professionell rangegangen. Auf Nordkurier ist Verlass. Dankeschön",
+        "date": "2026-12-13",
+        "id": "ed91f30ce6cde826556daddab686dff060a1220ec5ed3e457fe2381cdabf0935"
+    },
+    {
+        "store": "android",
+        "app": "Nordkurier",
         "rating": 1,
         "text": "Wenn ich im Browser (Firefox & Samsung) den Nordkurier lesen will kommt der Hinweis Sie sind nicht angemeldet. Zum Anmelden werde ich auf die Nordkurier-App geleitet. Dort kann ich mich anmelden, aber die Anmeldung wird nicht zum Browser weitergeleitet. Ich kann also nicht im Browser die Nordkurier lesen und die PDF-Datei herunterladen. - Welches Gefühl beschreibt am besten Ihre Reaktion auf diesen Artikel - was soll diese schwach.... Leiste? Der Usedom-Kurier fehlt!",
         "date": "2026-12-07",
