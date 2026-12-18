@@ -3,6 +3,22 @@
         "store": "android",
         "app": "Nordkurier",
         "rating": 5,
+        "text": "alles super danke",
+        "date": "2026-12-17",
+        "id": "30f59ff82ff3a0117bf4d0678fa684e1ab4b856db1d2960000ec3c5e8e96b43c"
+    },
+    {
+        "store": "ios",
+        "app": "Schwäbische",
+        "rating": 1,
+        "text": "Diese App ist einfach schlecht gemacht, leider gibt es keine 0-Sterne-Bewertung:\n- Wenn ich die App öffne, geht die Musik aus, die ich über eine andere App höre. Warum? Man braucht keinen Ton, um Artikel lesen zu können. \n- Alle paar Wochen muss ich meine ausgewählten Regionen neu festlegen. Wenn ich in einer App eine Einstellung mache, erwarte ich, dass sie diese auch langfristig speichert.\n- Ich zahle monatlich Geld für ein Online-Abo und es werden ständig sinnlose Werbeanzeigen in Vollformat eingeblendet, die man nicht schließen kann und die den Zugriff auf die Inhalte sperren. Erst nach dem Schließen und erneuten Öffnen der App sind sie weg. \n- Mehrfach poppte eine Cookie-Abfrage auf. Wenn ich hier nicht alle Cookies zulasse, funktioniert die App nicht. Bei jeder anderen App kann man die Cookies auf das nötigste begrenzen und die App funktioniert weiterhin gut, ohne dass man von irgendjemandem, den mein Leseverhalten nichts angeht getrackt wird.\n- Oft sind die „neusten Artikel“ uralt und bleiben lange an erster Stelle stehen.\n- Seit heute kann ich nicht mehr vernünftig durch die Artikel scrollen. Wenn ich über die Artikel wische laufen sie extrem schnell durch, ohne dass man sie stoppen kann.\n- Auch die Qualität der Artikel lässt zu wünschen übrig. Reißerische Überschriften und wenig sinnvolle Information. \n\nFAZIT: Wenn ihr Unbedingt die Schwäbische Zeitung lesen wollt, kauft Euch die Papierausgabe. Wenn ihr Nachrichten online lesen und nicht unbedingt die neusten Infos über die regionalen Kaninchenzüchtervereine braucht, gibt es bessere und günstigere Apps.",
+        "date": "2026-12-16",
+        "id": "31452727e2cb22e5c18a613eada5e49770dda3ec8240f4f05ac4d9d036e56da9"
+    },
+    {
+        "store": "android",
+        "app": "Nordkurier",
+        "rating": 5,
         "text": "vielen lieben Dank an Herren Lucius und Melzer. Sie haben uns erst genommen. Beide Redakteure sind an unsere Probleme einfühlsam und professionell rangegangen. Auf Nordkurier ist Verlass. Dankeschön",
         "date": "2026-12-13",
         "id": "ed91f30ce6cde826556daddab686dff060a1220ec5ed3e457fe2381cdabf0935"
