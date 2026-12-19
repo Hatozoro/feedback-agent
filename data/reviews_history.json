@@ -1,6 +1,14 @@
 [
     {
         "store": "android",
+        "app": "Schwäbische",
+        "rating": 3,
+        "text": "Viel zu viel Werbung - auch für Abonnenten.",
+        "date": "2026-12-18",
+        "id": "11e77dbd8820a69c9ec261b855ffe0b072b3b35924335a3a7260e274f15138c0"
+    },
+    {
+        "store": "android",
         "app": "Nordkurier",
         "rating": 5,
         "text": "alles super danke",
