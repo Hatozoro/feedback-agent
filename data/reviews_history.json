@@ -1,6 +1,22 @@
 [
     {
         "store": "android",
+        "app": "Nordkurier",
+        "rating": 2,
+        "text": "die App stürzt seit kurzem immer nach wenigen Sekunden ab , seit dem Update vom 11.12.26",
+        "date": "2026-12-21",
+        "id": "16b9c274504cce557cf4e8cb0972a8dafafdf18a4512cd41af6d9c59896b3c2e"
+    },
+    {
+        "store": "android",
+        "app": "Schwäbische",
+        "rating": 3,
+        "text": "Man kann die Zeitung gut lesen. Beim Vorlesen werden aber Jahreszahlen und Abkürzungen falsch gesprochen. Auf der Titelseite fehlen Links zu den ausführlichen Artikeln im Innenteil.",
+        "date": "2026-12-20",
+        "id": "d354257d8784c609089cde97805ddf0f4d11e7ee5a6ba178dd06b7254abf2081"
+    },
+    {
+        "store": "android",
         "app": "Schwäbische",
         "rating": 3,
         "text": "Viel zu viel Werbung - auch für Abonnenten.",
