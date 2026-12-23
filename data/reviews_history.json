@@ -11,9 +11,25 @@
         "store": "android",
         "app": "Schwäbische",
         "rating": 3,
+        "text": "hallo zusammen,seit einiger Zeit Stelle ich fest, dass sich beim öffner der e-paper Zeitung ohne ,dass ich die Schrift vergrößere die Lesbarkeit der anderen Artikel bei der Blattgesammt Ansicht ,nicht mehr so scharf darstellt. warum?und was kann ich dagegen tun. Werner Rebholz. das war schon viel besser. und nein, es liegt nicht an meinen Augen.",
+        "date": "2026-12-21",
+        "id": "1d997d0be5f1d5a2a95f330f2ed0271376fb77e56a0980b75711df49da8cd28a"
+    },
+    {
+        "store": "android",
+        "app": "Schwäbische",
+        "rating": 3,
         "text": "Man kann die Zeitung gut lesen. Beim Vorlesen werden aber Jahreszahlen und Abkürzungen falsch gesprochen. Auf der Titelseite fehlen Links zu den ausführlichen Artikeln im Innenteil.",
         "date": "2026-12-20",
         "id": "d354257d8784c609089cde97805ddf0f4d11e7ee5a6ba178dd06b7254abf2081"
+    },
+    {
+        "store": "ios",
+        "app": "Schwäbische",
+        "rating": 2,
+        "text": "Liebe Programmierer, wollen Sie den ansich geneigten Leser mit Ihren ständigen Verschlimmbesserungen an der GUI eigentlich in den Wahnsinn treiben? Ihr übermäßiger Zoom und dem Seitenwechsel ausschließlich bei vollständiger Seitenansicht (nicht mehr direkt) vor ein paar Jahren war ja schon Schlimm genug. Nein, auch die Verschiebung des Zurück-Pfeils nach links oben war ergonomischer Blödsinn. Und jetzt? Mit dem letzten Update im Dez. 2026 haben Sie das horizontale Verschieben mit nur einem Finger unterdrückt, so dass dieses Unterfangen mit zwei Fingern zu einer gezoomten Wackelpartie wird. Auch das empfinde ich als ergonomischen Irrsinn. Wirklich gut war die App nur vor all diesen Verschlimmbesserungen vor ein paar Jahren, Warum machen Sie das? Wenn das so weiter geht, muss ich wohl wieder über eine erneute Kündigung des digitalen Abos nachdenken.",
+        "date": "2026-12-19",
+        "id": "ebc37a14e835c3095501be04868fccbed8210743de15e4d246f8159321455740"
     },
     {
         "store": "android",
@@ -24,12 +40,28 @@
         "id": "11e77dbd8820a69c9ec261b855ffe0b072b3b35924335a3a7260e274f15138c0"
     },
     {
+        "store": "ios",
+        "app": "Schwäbische",
+        "rating": 1,
+        "text": "Inhalte mit Rechtschreibfehlern ohne Ende. Dauernd Werbung trotz bezahltem Abo Inhalt. Bedienung der App ist schrecklich, wechseln zwischen den Inhalten umständlich.",
+        "date": "2026-12-18",
+        "id": "86504a85cbcf90b5e9915f7b6d7b841bc12489ee514427258104a04899bd30f7"
+    },
+    {
         "store": "android",
         "app": "Nordkurier",
         "rating": 5,
         "text": "alles super danke",
         "date": "2026-12-17",
         "id": "30f59ff82ff3a0117bf4d0678fa684e1ab4b856db1d2960000ec3c5e8e96b43c"
+    },
+    {
+        "store": "ios",
+        "app": "Schwäbische",
+        "rating": 1,
+        "text": "Zu viel Werbung (obwohl wir ja schon zahlen). Seit neuestem kann ich nicht mehr durch die Rubriken scrollen, nur in Schneckentempo ansonsten startet der Turbomodus und ich bin am Ende der Galerie. Leute das kann man doch mit ordentlichem Testen bemerken. Ist übrigens sowohl bei iOS als auch bei Android so. \nDas mit der Musik, dass die ausgeht wenn ich eure App öffne, nervt auch sehr. Mein Sohn hat gestern Musik gehört und ich wollte einfach nur einen Artikel sehen und schwupps Musik aus.",
+        "date": "2026-12-17",
+        "id": "66623cc201ea820dc7d8756f852a5a20a3097bd6eb5da3ebd35b30b94217a40c"
     },
     {
         "store": "ios",
