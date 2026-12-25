@@ -1,6 +1,14 @@
 [
     {
         "store": "android",
+        "app": "Schwäbische",
+        "rating": 5,
+        "text": "Hallo, diese Woche das 2 te Mal das ich Zeitung nicht lesen kann, das sich die App nicht öffnen lässt.",
+        "date": "2026-12-23",
+        "id": "d20d34b8e9f6a93119a2c8bb57e2c3ee7c53b3ea1b6a265b9137f81852834445"
+    },
+    {
+        "store": "android",
         "app": "Nordkurier",
         "rating": 2,
         "text": "die App stürzt seit kurzem immer nach wenigen Sekunden ab , seit dem Update vom 11.12.26",
