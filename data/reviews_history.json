@@ -2,6 +2,22 @@
     {
         "store": "android",
         "app": "Schwäbische",
+        "rating": 1,
+        "text": "da ist eine Sauerei",
+        "date": "2026-12-27",
+        "id": "4a78093cecce65893296747e289f8bdd2e4d0a569808b90bd6ae7f29f819e25f"
+    },
+    {
+        "store": "android",
+        "app": "Schwäbische",
+        "rating": 1,
+        "text": "Bedienung grottenschlecht!! ich komme mir der Bedienung der Android-App absolut nicht klar. während des horizontalen Scrollen springt die App aus der Zeitungsanzeige zurück auf den Homescreen und ich muss zum weiterlesen die Ausgabe erneut öffnen und wieder zur zuletzt angesehen Seite blättern. einfach nur nervig!!!",
+        "date": "2026-12-26",
+        "id": "b232c09b285a2db5cc8330f0f5f11ad8786fd28a1aa718d2cd8497cd22a5efd5"
+    },
+    {
+        "store": "android",
+        "app": "Schwäbische",
         "rating": 5,
         "text": "Hallo, diese Woche das 2 te Mal das ich Zeitung nicht lesen kann, das sich die App nicht öffnen lässt.",
         "date": "2026-12-23",
