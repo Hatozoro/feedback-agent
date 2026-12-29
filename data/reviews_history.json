@@ -1,11 +1,27 @@
 [
     {
         "store": "android",
+        "app": "Nordkurier",
+        "rating": 3,
+        "text": "Bisher konnte man am Handy hochkant die Zeitung einigermaßen lesen. jetzt funktioniert das verschieben mit einem Finger nicht mehr im Hochkant also Handy Normal Modus. Quer ja. sehr zu bemangeln ist, dass Artikel in der App ohne Abo bereits 2-3 Tage zu lesen sind und in der Zeitung eben später. Da finanziert der zahlende Kunde das Lesen der kostenlosen Nutzer!",
+        "date": "2026-12-28",
+        "id": "c7615f188baf824feea0191a91d3ef064aa08b458f17d7c89ff6f1859681c5ad"
+    },
+    {
+        "store": "android",
         "app": "Schwäbische",
         "rating": 1,
         "text": "da ist eine Sauerei",
         "date": "2026-12-27",
         "id": "4a78093cecce65893296747e289f8bdd2e4d0a569808b90bd6ae7f29f819e25f"
+    },
+    {
+        "store": "android",
+        "app": "Schwäbische",
+        "rating": 1,
+        "text": "Stürzt täglich ab mehr als unzufrieden",
+        "date": "2026-12-27",
+        "id": "e72515d949d438a2bd114e237784a484845a0d2ff5690da12c051a42bc0d2f4b"
     },
     {
         "store": "android",
